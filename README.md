@@ -1,4 +1,4 @@
-# UĞUR AKŞAHİN - Software Developer | QA Engineer | Backend Enthusiast
+# UĞUR AKŞAHİN - Software Developer | QA Engineer | Backend Engineer
 
 ---
 
