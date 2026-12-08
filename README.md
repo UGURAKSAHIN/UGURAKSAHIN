@@ -1,67 +1,48 @@
-# UĞUR AKŞAHİN - Software Developer | QA Engineer | Backend Engineer
+# Uğur Akşahin
 
----
+**Backend Development · QA Automation**
 
-## 🚀 About Me
-- 🎓 Electrical & Electronics Engineering Graduate  
-- 🔍 Focusing on **Backend Development, QA Automation, and R&D software projects**  
-- 💡 Passionate about clean architecture, scalable systems, and real-world product development  
-- 🌍 Career goal: Build impactful software products and work in international tech teams  
-- 🇹🇷 Currently based in Istanbul, open to **global opportunities**
+I’m an Electrical and Electronics Engineer at İSKİ, where I support electronic
+and communication systems. My engineering background includes SCADA and
+industrial automation.
 
----
+My software focus is building REST APIs with Java and Spring Boot and developing
+automated tests with JUnit and Selenium. I’m based in Istanbul, Türkiye, and open
+to international software engineering opportunities.
 
-## 🛠️ Tech Stack
+## Featured Projects
 
-### 💻 Programming & Backend
-- **Java**, Spring Boot, Hibernate  
-- **Python**, Flask, FastAPI  
-- **JavaScript**, Node.js  
-- SQL (MySQL, PostgreSQL), MongoDB
+### E-Commerce Backend
 
-### 🎨 Frontend
-- React.js, TailwindCSS, Bootstrap  
-- Axios, React Router, i18n
+A modular Spring Boot backend for managing products, categories, orders, and
+payments. It includes JWT authentication and REST endpoints for product CRUD
+operations.
 
-### 🧪 QA & Testing
-- Selenium, JUnit, Postman  
-- ISTQB Foundation (Preparing)
+[View the repository](https://github.com/UGURAKSAHIN/E-Commerce.Application)
 
-### ⚙️ DevOps & Tools
-- Git, GitHub Actions  
-- Docker  
-- Postman, Swagger  
-- Linux (Ubuntu)
+### PID-Controlled Ball Balancer
 
----
+An Arduino-based graduation project that uses PID feedback to balance a rolling
+ball. I designed and implemented the controller on the physical system, combining
+control theory, embedded programming, and hardware integration.
 
-## 🚧 Featured Projects (Productized)
+## Technical Skills
 
-### 🔹 **E-Commerce Backend (Java + Spring Boot)**
-A modular, extensible backend architecture for e-commerce platforms.  
-**Features:** JWT Auth, Product CRUD, Orders, Payments, Category Management  
-📌 *Turning into a SaaS-ready backend service*
+| Area | Technologies |
+| --- | --- |
+| Backend | Java, Spring Boot, Hibernate, Python, Flask, FastAPI, JavaScript, Node.js |
+| Databases | PostgreSQL, MySQL, MongoDB |
+| Testing and API tools | JUnit, Selenium, Postman, Swagger |
+| Frontend | React, Tailwind CSS, Bootstrap |
+| Development tools | Git, GitHub Actions, Docker, Linux |
 
-➡️ Repo: https://github.com/UGURAKSAHIN/E-Commerce.Application
+## Currently Working On
 
----
+- Preparing the e-commerce backend for deployment as a standalone service.
+- Expanding automated test coverage with JUnit and Selenium.
+- Preparing for the ISTQB Foundation Level exam.
 
-### 🔹 **PID-Based Ball Balancer (Graduation Project)**
-Designed and implemented a PID-controlled hardware system using Arduino to stabilize a rolling ball.
+## Contact
 
-📌 Demonstrates control systems + embedded programming + algorithmic thinking.
-
----
-
-## 📈 Current Goals
-- Build **deployable SaaS micro-products** from existing GitHub projects  
-- Strengthen **Spring Boot & React full-stack** development  
-- Improve QA automation (Selenium + JUnit)  
-- Prepare for **ISTQB certification**
-
----
-
-## 📫 Contact
-- 📧 Email: **uguraksahin1903@gmail.com**  
-- 🌐 LinkedIn: **https://www.linkedin.com/in/uguraksahin**  
-
+[LinkedIn](https://www.linkedin.com/in/uguraksahin) ·
+[Email](mailto:uguraksahin1903@gmail.com)
