@@ -41,8 +41,3 @@ control theory, embedded programming, and hardware integration.
 - Preparing the e-commerce backend for deployment as a standalone service.
 - Expanding automated test coverage with JUnit and Selenium.
 - Preparing for the ISTQB Foundation Level exam.
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/uguraksahin) ·
-[Email](mailto:uguraksahin1903@gmail.com)
