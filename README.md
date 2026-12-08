@@ -1,43 +1,20 @@
 # Uğur Akşahin
 
-**Backend Development · QA Automation**
+**Electrical & Electronics Engineer at İSKİ · Backend Development & API Test Automation**
 
-I’m an Electrical and Electronics Engineer at İSKİ, where I support electronic
-and communication systems. My engineering background includes SCADA and
-industrial automation.
+I’m an Electrical and Electronics Engineer based in Istanbul. At İSKİ, I support the installation, operation, and maintenance of electronic and communication systems. In my software projects, I build web applications and write automated API tests.
 
-My software focus is building REST APIs with Java and Spring Boot and developing
-automated tests with JUnit and Selenium. I’m based in Istanbul, Türkiye, and open
-to international software engineering opportunities.
+## Selected Projects
 
-## Featured Projects
+- **[Personnel Tracking System](https://github.com/UGURAKSAHIN/Personnel-Tracking-System)** · An offline-first personnel dashboard with a Node.js backend option and automated smoke tests.
+- **[RestfulBooker API Tests](https://github.com/UGURAKSAHIN/RestfulBooker)** · A Java test suite using REST Assured and TestNG to verify HTTP status codes and response fields for GET, POST, and PUT requests.
+- **[CurrentTimeProject](https://github.com/UGURAKSAHIN/CurrentTimeProject)** · A C# and ASP.NET Core MVC application that displays the current date and time.
+- **[E-Commerce Application](https://github.com/UGURAKSAHIN/E-Commerce_Application)** · A Java project that models products, shopping carts, and orders.
 
-### E-Commerce Backend
+## Engineering Project
 
-A modular Spring Boot backend for managing products, categories, orders, and
-payments. It includes JWT authentication and REST endpoints for product CRUD
-operations.
+For my graduation project, I built an Arduino-based system that used PID feedback to control the position of a rolling ball.
 
-[View the repository](https://github.com/UGURAKSAHIN/E-Commerce.Application)
+## Contact
 
-### PID-Controlled Ball Balancer
-
-An Arduino-based graduation project that uses PID feedback to balance a rolling
-ball. I designed and implemented the controller on the physical system, combining
-control theory, embedded programming, and hardware integration.
-
-## Technical Skills
-
-| Area | Technologies |
-| --- | --- |
-| Backend | Java, Spring Boot, Hibernate, Python, Flask, FastAPI, JavaScript, Node.js |
-| Databases | PostgreSQL, MySQL, MongoDB |
-| Testing and API tools | JUnit, Selenium, Postman, Swagger |
-| Frontend | React, Tailwind CSS, Bootstrap |
-| Development tools | Git, GitHub Actions, Docker, Linux |
-
-## Currently Working On
-
-- Preparing the e-commerce backend for deployment as a standalone service.
-- Expanding automated test coverage with JUnit and Selenium.
-- Preparing for the ISTQB Foundation Level exam.
+I’m open to international opportunities in backend development and test automation. Connect with me on [LinkedIn](https://www.linkedin.com/in/uguraksahin).
