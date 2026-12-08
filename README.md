@@ -1,8 +1,8 @@
 # Uğur Akşahin
 
-**Electrical & Electronics Engineer at İSKİ · Backend Development & API Test Automation**
+**Electrical & Electronics Engineer at ISKI · Backend Development & API Test Automation**
 
-I’m an Electrical and Electronics Engineer based in Istanbul. At İSKİ, I support the installation, operation, and maintenance of electronic and communication systems. In my software projects, I build web applications and write automated API tests.
+I’m an Electrical and Electronics Engineer based in Istanbul. At ISKI, I support the installation, operation, and maintenance of electronic and communication systems. In my software projects, I build web applications and write automated API tests.
 
 ## Selected Projects
 
